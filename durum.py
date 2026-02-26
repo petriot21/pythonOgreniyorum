@@ -1,8 +1,25 @@
-import codecs
+"""komut_parcalari=["git","push","match","catch"]
 
-print(codecs.ascii_encode("v"))
+match komut_parcalari:
+    case ["git","commit"]:
+        islem="yeni repo başlatılıyor"
+    case ["git","commit","-m",mesaj]:
+        islem=f"commit oluşturuluyor: {mesaj}"
+    
+    case ["git","push",hedef]:
+        islem=f"{hedef}-> hedefine gönderiliyor.."
+    case ["git",alt_komut,*diger]:
+        islem=f"git komutu: {alt_komut}, ek argümanlar: {diger}"
+    
+    case _:
+        islem="tanımlanmayan komut"
+    
 
-"""nokta=(3,5)
+print(islem)
+        
+
+
+nokta=(3,5)
 
 match nokta:
 
